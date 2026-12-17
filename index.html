@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10202b"><title>Sprouts & Lands — The Lost Christmas Star</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;600;700;800&family=Fredoka:wght@500;600;700&display=swap');
+:root{--night:#10202b;--pine:#244a40;--gold:#f4d58b;--cream:#fff4df;--mint:#c4d9c2}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,91%);margin:auto}.nav{height:80px;position:absolute;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.3rem Fredoka;letter-spacing:.03em}.brand small{display:block;color:var(--gold);font:700 .58rem 'DM Sans';letter-spacing:.2em}.links{display:flex;gap:26px;font-size:.82rem;font-weight:700;color:#d1ddd5}.sound,.ghost{background:#ffffff0b;border:1px solid #e8d8ae66;color:var(--cream);padding:11px 16px;border-radius:3px}.hero{min-height:740px;padding:130px 0 70px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 70% 45%,#345c55 0,#1a3840 35%,#10202b 75%)}.aurora{position:absolute;inset:0;opacity:.3;background:linear-gradient(115deg,transparent 25%,#80aa8a55 42%,transparent 58%);filter:blur(22px);animation:glow 10s alternate infinite}.stars{position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#f4d58b 1px,transparent 1.5px);background-size:87px 87px,137px 137px;opacity:.35}.hero-grid{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:25px}.eyebrow,.label{color:var(--gold);font-size:.7rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.eyebrow:before{content:'✦  '}.hero h1{font:600 clamp(4.3rem,8vw,7.4rem)/.82 'Cormorant Garamond';letter-spacing:-.04em;margin:23px 0}.hero h1 em{color:var(--gold);font-weight:500}.hero p{color:#c2d2c9;line-height:1.8;max-width:460px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:14px 21px;border:0;font-weight:800;font-size:.82rem;border-radius:3px;transition:.2s}.gold{background:var(--gold);color:#1b332d;box-shadow:0 4px #a8884c}.btn:hover{transform:translateY(-3px)}.tiny{font-size:.72rem!important;color:#9db1a7!important}.globe-wrap{height:500px;display:grid;place-items:center;perspective:900px}.globe{width:min(430px,85vw);aspect-ratio:1;border-radius:50%;position:relative;overflow:hidden;border:9px solid #d9e8df33;box-shadow:inset -25px -25px 50px #06151c99,inset 12px 12px 30px #fff3,0 28px 70px #0009,0 0 60px #c3e1d522;background:radial-gradient(circle at 35% 20%,#c1e4df55,transparent 28%),linear-gradient(#648d91,#244d56 60%,#142d38);animation:float 6s ease-in-out infinite}.globe:after{content:'';position:absolute;inset:0;border-radius:50%;background:linear-gradient(115deg,#fff5,transparent 28%,transparent 70%,#fff1);pointer-events:none}.moon{position:absolute;top:14%;right:23%;width:54px;height:54px;border-radius:50%;background:#ffe6a5;box-shadow:0 0 35px 12px #ffe6a555}.star{position:absolute;top:17%;left:40%;font-size:36px;color:#ffe6a5;text-shadow:0 0 25px #ffe6a5}.ground{position:absolute;bottom:-8%;left:-10%;width:120%;height:48%;border-radius:50% 50% 0 0;background:linear-gradient(#f4f0dc,#d4e5d9 65%,#a8c8ba);box-shadow:0 -12px 25px #d5f2e955}.hill{position:absolute;bottom:20%;width:75%;height:25%;border-radius:50% 50% 0 0;background:#dce9da}.h1{left:-15%;transform:rotate(8deg)}.h2{right:-18%;background:#c4dcd0;transform:rotate(-8deg)}.cabin{position:absolute;z-index:2;bottom:32%;left:38%;width:110px;height:88px;background:#965d49;clip-path:polygon(0 35%,50% 0,100% 35%,100% 100%,0 100%)}.roof{position:absolute;z-index:3;bottom:57%;left:34%;width:135px;height:65px;background:#344f45;clip-path:polygon(50% 0,100% 75%,0 75%);filter:drop-shadow(0 5px 0 #e3eee2)}.win{position:absolute;z-index:4;bottom:43%;left:43%;width:15px;height:19px;background:#ffe49a;box-shadow:0 0 15px 5px #ffd36c99}.win.two{left:59%}.door{position:absolute;z-index:4;bottom:31%;left:53%;height:34px;width:19px;background:#583b34;border-radius:9px 9px 0 0}.tree{position:absolute;z-index:3;bottom:28%;font-size:82px;filter:drop-shadow(0 7px 4px #142d2a66)}.t1{left:9%}.t2{right:8%;font-size:95px}.t3{right:27%;font-size:54px;bottom:29%}.snowman{position:absolute;z-index:4;bottom:18%;left:24%;font-size:54px}.base{width:280px;height:43px;margin-top:-4px;border-radius:50%;background:linear-gradient(#d9c59e,#876c4e);box-shadow:0 20px 25px #0006;display:grid;place-items:center;color:#514331;font-size:.62rem;font-weight:800;letter-spacing:.2em}.spark{position:absolute;color:var(--gold);font-size:26px;animation:twinkle 2s alternate infinite}.s1{left:7%;top:16%}.s2{right:5%;top:25%}.s3{right:10%;bottom:12%}@keyframes float{50%{transform:translateY(-12px) rotateY(8deg)}}@keyframes twinkle{to{opacity:.3;transform:scale(.7) rotate(20deg)}}@keyframes glow{to{transform:translateX(7%) skewX(-8deg);opacity:.5}}.snowflake{position:fixed;top:-20px;z-index:20;color:#fff;pointer-events:none;text-shadow:0 0 8px #fff;animation:fall linear infinite}@keyframes fall{to{transform:translateY(110vh) translateX(35px) rotate(220deg)}}section{padding:95px 0}.story{background:#f5efdf;color:#213b34}.title{font:600 clamp(3rem,5.5vw,5rem)/.92 'Cormorant Garamond';margin:13px 0 18px}.intro{max-width:650px;color:#62756a;line-height:1.8}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;margin-top:45px}.letter{background:#fffaf0;border:1px solid #e5d9bf;padding:34px;box-shadow:8px 8px #e7dcc4;position:relative}.letter h3{font:600 2rem 'Cormorant Garamond';margin:0 0 14px}.letter p{color:#62746a;line-height:1.85}.signature{font:italic 1.4rem 'Cormorant Garamond';color:#a15e48}.art{height:360px;border-radius:48% 48% 5px 5px;background:linear-gradient(#a9c9c2,#e6ddb9);display:grid;place-items:center;position:relative;overflow:hidden}.art strong{font-size:165px;filter:drop-shadow(0 15px 8px #344c3744)}.art span{position:absolute;bottom:30px;font-size:55px}.art span:nth-child(2){left:15%}.art span:nth-child(3){right:17%}.quest{background:#172a32}.center{text-align:center}.center .intro{margin:auto}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:45px}.place{position:relative;text-align:left;min-height:250px;padding:19px 15px;background:linear-gradient(155deg,#294a42,#1a3337);border:1px solid #ffffff20;transition:.2s}.place:hover{transform:translateY(-6px);border-color:var(--gold)}.place.found{border-color:var(--gold);background:linear-gradient(155deg,#405e45,#263e3b)}.place small{color:#e0c982;font-weight:800;letter-spacing:.12em;font-size:.62rem}.place .art-icon{font-size:52px;display:block;margin:22px 0 15px}.place h3{font:600 1.35rem 'Cormorant Garamond';margin:0 0 7px}.place p{font-size:.75rem;line-height:1.55;color:#b7c9bf;margin:0}.place .tag{display:none;color:var(--gold);font-size:.66rem;font-weight:800;margin-top:12px}.place.found .tag{display:block}.place button{position:absolute;inset:0;background:transparent;border:0;color:transparent}.progress{max-width:780px;margin:32px auto 0;display:flex;align-items:center;gap:15px;color:#dce5dc;font-size:.78rem}.track{height:8px;background:#ffffff22;border-radius:20px;flex:1;overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#a9c98e,#f4d58b);transition:.4s}.count{color:var(--gold);font-weight:800}.note{color:#91a99e;font-size:.75rem;margin-top:13px}.finale{background:radial-gradient(ellipse at 50% 15%,#35584b,#172a32 65%)}.finalbox{max-width:790px;margin:auto;text-align:center;padding:48px 24px;border:1px solid #d9c17c66;background:#ffffff08}.bigstar{font-size:70px;color:var(--gold);text-shadow:0 0 25px #ffdb82;animation:twinkle 1.5s alternate infinite}.finalbox h2{font:600 clamp(3rem,6vw,5rem)/.9 'Cormorant Garamond';margin:16px}.finalbox p{color:#bfd0c5;line-height:1.75;max-width:560px;margin:0 auto 25px}.gift{padding:15px 22px;background:var(--gold);color:#243b32;font-weight:800;border:0}.gift:disabled{opacity:.35;cursor:not-allowed}.reveal{display:none;max-width:500px;margin:25px auto 0;padding:23px;background:#fff5df;color:#29443a;line-height:1.7}.reveal.show{display:block;animation:pop .5s}@keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}footer{padding:28px 0;color:#91a79b;border-top:1px solid #ffffff16;font-size:.77rem}.foot{display:flex;justify-content:space-between;gap:15px}.modal{position:fixed;inset:0;background:#07131be8;z-index:40;display:none;place-items:center;padding:20px}.modal.open{display:grid}.dialog{width:min(450px,100%);background:#f6efdf;color:#233c34;padding:32px;text-align:center;position:relative}.dialog h3{font:600 2.3rem 'Cormorant Garamond';margin:5px}.dialog p{color:#65766b;line-height:1.7}.dialog .emoji{font-size:65px;margin:15px}.close{position:absolute;right:12px;top:8px;background:transparent;font-size:26px;color:#53685c}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;transition:.3s;background:var(--gold);color:#1e342c;padding:12px 18px;z-index:50;font-weight:800;font-size:.8rem;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:850px){.links{display:none}.hero-grid{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.actions{justify-content:center}.globe-wrap{height:450px}.story-grid{grid-template-columns:1fr}.map{grid-template-columns:repeat(2,1fr)}.place:last-child{grid-column:span 2}}@media(max-width:520px){.hero{padding-top:115px}.hero h1{font-size:4.2rem}.globe-wrap{height:370px;transform:scale(.88);margin:-10px 0}.globe{width:350px}.base{width:240px}.map{gap:8px}.place{padding:14px 11px;min-height:225px}.place .art-icon{font-size:43px}.place h3{font-size:1.18rem}.place:last-child{grid-column:span 2}.story-grid{gap:25px}.letter{padding:25px}.foot{flex-direction:column;text-align:center}}
+
+/* Competition polish */
+.nav-tools{display:flex;gap:8px;align-items:center}
+.sound{border:1px solid #ffffff35;background:#ffffff0b;color:#e9e5d6;padding:9px 12px;border-radius:99px;font-size:.72rem}
+.globe-wrap{position:relative;isolation:isolate}
+# winter3d{display:none}
+#winter3d{position:absolute;inset:0;width:100%;height:100%;z-index:2;cursor:grab;filter:drop-shadow(0 24px 34px #0007)}
+#winter3d:active{cursor:grabbing}
+.globe-wrap .spark{z-index:3;pointer-events:none}
+.globe-wrap .globe{transition:opacity .5s}.globe-wrap.three-ready .globe{opacity:0}
+.globe-wrap.three-ready .globe-wrap-fallback{opacity:0}
+.story,.quest,.wish{position:relative}
+.story,.quest,.wish{overflow:hidden}
+.story:before,.quest:before{content:"✦  ✧  ✦";position:absolute;right:5%;top:55px;color:#f4d58b35;letter-spacing:1.4rem;font-size:1.4rem;pointer-events:none}
+.place{transition:transform .35s,box-shadow .35s,border-color .35s}
+.place:hover{transform:translateY(-8px);box-shadow:0 20px 45px #0005}
+.place button{transition:transform .2s,filter .2s}
+.place button:hover{transform:scale(1.04);filter:brightness(1.12)}
+.reveal-up{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal-up.visible{opacity:1;transform:translateY(0)}
+#soundToggle[aria-pressed="true"]{border-color:#f4d58b;color:#f4d58b}
+@media(max-width:760px){.nav-tools{gap:5px}.sound{font-size:.62rem;padding:8px}.links{display:none}#winter3d{pointer-events:none}}
+@media(prefers-reduced-motion:reduce){.reveal-up{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+</style></head><body>
+<nav class="nav wrap"><a class="brand" href="#top">✦ SPROUTS & LANDS<small>THE CHRISTMAS CHRONICLES</small></a><div class="links"><a href="#story">The legend</a><a href="#quest">Find the stars</a><a href="#wish">Christmas wish</a></div><div class="nav-tools"><button class="sound" id="snowToggle">❄ Snow is falling</button><button class="sound" id="soundToggle" aria-pressed="false">♫ Sound off</button></div></nav>
+<header class="hero" id="top"><div class="aurora"></div><div class="stars"></div><div class="wrap hero-grid"><div><span class="eyebrow">A winter adventure · Christmas special</span><h1>The Lost<br><em>Christmas</em><br>Star.</h1><p>The Great Christmas Star has shattered into five magical fragments. The village lights are fading, the forest has gone quiet, and only one little explorer can bring the wonder back.</p><div class="actions"><a class="btn gold" href="#quest">Begin the star hunt ✦</a><a class="btn ghost" href="#story">Read the legend</a></div><p class="tiny">✧ Five hidden fragments. One very bright Christmas. ✧</p></div><div class="globe-wrap"><canvas id="winter3d" aria-label="A miniature 3D Christmas village inside a snow globe"></canvas><span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">❄</span><div><div class="globe"><div class="moon"></div><div class="star">★</div><div class="hill h1"></div><div class="hill h2"></div><div class="ground"></div><div class="cabin"></div><div class="roof"></div><div class="win"></div><div class="win two"></div><div class="door"></div><div class="tree t1">🎄</div><div class="tree t2">🌲</div><div class="tree t3">🎄</div><div class="snowman">☃️</div></div><div class="base">SPROUTS & LANDS</div></div></div></div></header>
+<section class="story" id="story"><div class="wrap"><span class="label">A letter from the winter keeper</span><h2 class="title">Dear little<br>stargazer...</h2><p class="intro">A tiny tale from the snow-covered corners of Sprouts & Lands. The kind of magic that only appears when the world slows down.</p><div class="story-grid"><article class="letter"><h3>The night the sky went quiet</h3><p>Every winter, the Great Christmas Star watches over Sprouts & Lands. Its glow wakes the sleepy pine trees, warms the homes of woodland friends and guides lost travellers home.</p><p>But last night, a mischievous wind swept across the mountain and scattered the star into five shining pieces. Without them, the village's Christmas Eve celebration cannot begin.</p><p>Will you journey through the snowy lands, find each fragment and help the forest shine again?</p><div class="signature">With hope & a little sparkle,<br>The Winter Keeper ✧</div></article><div class="art"><strong>🎄</strong><span>🦌</span><span>🎁</span></div></div></div></section>
+<section class="quest" id="quest"><div class="wrap"><div class="center"><span class="label">Your quest begins here</span><h2 class="title">Five places.<br>Five pieces of magic.</h2><p class="intro">Explore each location to uncover a star fragment. Tap a place to reveal its secret and add its sparkle to your collection.</p></div><div class="map">
+<article class="place" data-name="Frostpine Forest" data-icon="🌲" data-secret="The oldest pine remembers every Christmas wish whispered beneath its branches. The first star is tucked where the snow rests softly."><small>01 / THE WOODLAND</small><span class="art-icon">🌲</span><h3>Frostpine Forest</h3><p>Where the trees keep ancient secrets.</p><span class="tag">✦ STAR FOUND</span><button aria-label="Explore Frostpine Forest"></button></article>
+<article class="place" data-name="Gingerbread Lane" data-icon="🍪" data-secret="The bakers made a gingerbread trail for the winter birds. One golden crumb glows brighter than the rest—it holds the second star."><small>02 / THE VILLAGE</small><span class="art-icon">🍪</span><h3>Gingerbread Lane</h3><p>Follow the scent of cinnamon and wonder.</p><span class="tag">✦ STAR FOUND</span><button aria-label="Explore Gingerbread Lane"></button></article>
+<article class="place" data-name="Aurora Lake" data-icon="🦢" data-secret="When the northern lights dance on the frozen lake, a tiny light ripples beneath the ice. The lake has kept the third star safe."><small>03 / THE FROZEN SHORE</small><span class="art-icon">🦢</span><h3>Aurora Lake</h3><p>Where the sky comes down to say hello.</p><span class="tag">✦ STAR FOUND</span><button aria-label="Explore Aurora Lake"></button></article>
+<article class="place" data-name="Moonlit Market" data-icon="🏮" data-secret="The night market opens only when the moon is full. Trade a kind thought for a warm lantern, and its light will reveal the fourth star."><small>04 / THE NIGHT BAZAAR</small><span class="art-icon">🏮</span><h3>Moonlit Market</h3><p>Little treasures, big-hearted traders.</p><span class="tag">✦ STAR FOUND</span><button aria-label="Explore Moonlit Market"></button></article>
+<article class="place" data-name="Skybell Summit" data-icon="🔔" data-secret="At the top of the highest hill hangs a bell that rings only for brave hearts. Give it a ring—the final star has been waiting for you."><small>05 / THE SUMMIT</small><span class="art-icon">🔔</span><h3>Skybell Summit</h3><p>One last climb, one last bit of magic.</p><span class="tag">✦ STAR FOUND</span><button aria-label="Explore Skybell Summit"></button></article>
+</div><div class="progress"><span>STAR COLLECTION</span><div class="track"><div class="fill" id="fill"></div></div><span class="count" id="count">0 / 5</span></div><p class="note center" id="note">Your adventure is waiting. Explore a place to find your first fragment.</p></div></section>
+<section class="finale" id="wish"><div class="wrap"><div class="finalbox"><div class="bigstar">✦</div><span class="label">The final chapter</span><h2>Make a little<br>Christmas magic.</h2><p>When all five fragments are found, the Great Christmas Star can shine once more. Collect every piece to unlock a special wish from Sprouts & Lands.</p><button class="gift" id="gift" disabled>✧ UNLOCK THE CHRISTMAS WISH</button><div class="reveal" id="reveal"><div style="font-size:42px">🎁✨🎄</div><b>YOU BROUGHT THE MAGIC BACK!</b><br>May your days be bright, your heart be kind, and your little world always be full of wonder. The Sprouts & Lands winter friends wish you the happiest Christmas!<br><i style="font:italic 1.5rem 'Cormorant Garamond';color:#a15e43">With love, from the enchanted forest.</i></div></div></div></section>
+<footer><div class="wrap foot"><div><b style="font:700 1rem Fredoka;color:#e7d5a8">✦ SPROUTS & LANDS</b><br>A tiny world. A winter full of wonder.</div><div>Christmas Special · Interactive promotional experience</div><a href="#top">Back to the stars ↑</a></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><button class="close" id="close" aria-label="Close">×</button><span class="label">A secret from the winter lands</span><div class="emoji" id="modalIcon">🌲</div><h3 id="modalTitle">Frostpine Forest</h3><p id="secret"></p><button class="btn gold" id="collect">Collect star fragment ✦</button></div></div><div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);let found=new Set(),active=null;const modal=$('modal'),toast=$('toast');
+function message(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2200)}
+document.querySelectorAll('.place').forEach(card=>card.querySelector('button').addEventListener('click',()=>{active=card;$('modalIcon').textContent=card.dataset.icon;$('modalTitle').textContent=card.dataset.name;$('secret').textContent=card.dataset.secret;$('collect').disabled=card.classList.contains('found');$('collect').textContent=card.classList.contains('found')?'Star already collected ✓':'Collect star fragment ✦';modal.classList.add('open')}));
+function close(){modal.classList.remove('open')}$('close').onclick=close;modal.addEventListener('click',e=>{if(e.target===modal)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('collect').onclick=()=>{if(!active||active.classList.contains('found'))return;active.classList.add('found');found.add(active.dataset.name);$('collect').disabled=true;$('collect').textContent='Star collected ✓';let n=found.size;$('count').textContent=n+' / 5';$('fill').style.width=(n*20)+'%';$('note').textContent=n===5?'All five fragments are together. The Great Christmas Star is ready to shine!':'Wonderful! '+(5-n)+' star fragment'+(n===4?'':'s')+' left to find.';if(n===5){$('gift').disabled=false;message('THE GREAT STAR IS WHOLE! ✨');chime()}else message('Star fragment collected! '+n+'/5 ✦')};
+$('gift').onclick=()=>{if(found.size===5){$('reveal').classList.add('show');$('gift').textContent='CHRISTMAS MAGIC RESTORED ✓';$('reveal').scrollIntoView({behavior:'smooth',block:'center'})}};
+let snow=true;for(let i=0;i<65;i++){let f=document.createElement('i');f.className='snowflake';f.textContent=Math.random()>.5?'❄':'·';f.style.left=Math.random()*100+'vw';f.style.opacity=.2+Math.random()*.7;f.style.fontSize=(8+Math.random()*14)+'px';f.style.animationDuration=(9+Math.random()*17)+'s';f.style.animationDelay=(-Math.random()*20)+'s';document.body.appendChild(f)}
+// Reveal sections as they enter the viewport.
+document.querySelectorAll('.story-grid,.place,.center,.letter,.art').forEach(el=>el.classList.add('reveal-up'));
+if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal-up').forEach(el=>io.observe(el));}else document.querySelectorAll('.reveal-up').forEach(el=>el.classList.add('visible'));
+// Optional original UI chime (no copyrighted music).
+let audioCtx=null,soundOn=false;
+function chime(){if(!soundOn)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();const now=audioCtx.currentTime;[659.25,783.99,987.77].forEach((hz,i)=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=hz;g.gain.setValueAtTime(.0001,now+i*.12);g.gain.exponentialRampToValueAtTime(.055,now+i*.12+.025);g.gain.exponentialRampToValueAtTime(.0001,now+i*.12+.45);o.connect(g);g.connect(audioCtx.destination);o.start(now+i*.12);o.stop(now+i*.12+.48);});}catch(e){}}
+$('soundToggle').onclick=()=>{soundOn=!soundOn;$('soundToggle').setAttribute('aria-pressed',String(soundOn));$('soundToggle').textContent=soundOn?'♫ Sound on':'♫ Sound off';if(soundOn){chime();message('A little sparkle of sound ✨')}else message('Sound turned off')};
+document.querySelectorAll('.place button').forEach(b=>b.addEventListener('click',chime));
+$('snowToggle').onclick=()=>{snow=!snow;document.querySelectorAll('.snowflake').forEach(f=>f.style.display=snow?'block':'none');$('snowToggle').textContent=snow?'❄ Snow is falling':'❄ Snow paused';message(snow?'Let it snow!':'Snowfall paused')};
+</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+
+const canvas = document.getElementById('winter3d');
+const wrap = document.querySelector('.globe-wrap');
+if (canvas && wrap) {
+  try {
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(0x142c32, 9, 24);
+    const camera = new THREE.PerspectiveCamera(34, 1, .1, 80);
+    camera.position.set(0, 4.4, 12.8);
+    const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true});
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.22;
+
+    scene.add(new THREE.HemisphereLight(0xc8eaff, 0x18372d, 2.1));
+    const moonLight = new THREE.DirectionalLight(0xffe5b0, 3.1);
+    moonLight.position.set(-5, 8, 6); moonLight.castShadow = true; scene.add(moonLight);
+    const glow = new THREE.PointLight(0xffc96c, 18, 9);
+    glow.position.set(0, 2.4, 1.5); scene.add(glow);
+
+    const group = new THREE.Group(); scene.add(group);
+    const mat = (color, roughness=.8, metalness=0) => new THREE.MeshStandardMaterial({color,roughness,metalness});
+    const snowMat = mat(0xeaf4f1,.94), pineMat = mat(0x174c3b), pineLight = mat(0x286b50);
+    const woodMat = mat(0x76503c), roofMat = mat(0x442f39), goldMat = new THREE.MeshStandardMaterial({color:0xffd66e,emissive:0xffa51f,emissiveIntensity:2.4,roughness:.3});
+    const add = (geo, material, x,y,z, sx=1,sy=1,sz=1) => {
+      const m = new THREE.Mesh(geo,material); m.position.set(x,y,z); m.scale.set(sx,sy,sz); m.castShadow=true; m.receiveShadow=true; group.add(m); return m;
+    };
+
+    // Snow island and layered hills
+    add(new THREE.CylinderGeometry(4.05,4.15,.52,72), mat(0x304f4b),0,-.15,0);
+    add(new THREE.SphereGeometry(4.02,64,32,0,Math.PI*2,0,Math.PI/2),snowMat,0,.02,0,1,.52,1);
+    add(new THREE.SphereGeometry(2.2,48,24),mat(0xd5e8e2),-1.6,.12,-1.0,1.35,.22,.9);
+    add(new THREE.SphereGeometry(2.5,48,24),snowMat,1.5,.12,-1.0,1.2,.2,.8);
+
+    // Little alpine cabin
+    add(new THREE.BoxGeometry(1.25,.95,1.05),woodMat,-.45,.72,-.25);
+    const roofShape = new THREE.ConeGeometry(.98,.72,4);
+    const roof = add(roofShape,roofMat,-.45,1.52,-.25,1.0,1.0,1.0); roof.rotation.y=Math.PI/4; roof.rotation.x=.02;
+    add(new THREE.BoxGeometry(.22,.48,.06),mat(0x342a2a),-.45,.48,.29);
+    for (const x of [-.78,-.12]) {
+      add(new THREE.BoxGeometry(.2,.24,.055),goldMat,x,.83,.292);
+      add(new THREE.BoxGeometry(.035,.24,.06),mat(0x7b5935),x,.83,.33);
+    }
+    add(new THREE.BoxGeometry(.12,.12,.12),mat(0x9c5944),.02,1.95,-.22);
+
+    // Pine trees with snow caps
+    function tree(x,z,h,light=false){
+      const trunk=add(new THREE.CylinderGeometry(.07,.11,h*.22,8),woodMat,x,h*.11,z);
+      for(let j=0;j<3;j++){
+        const y=h*(.28+j*.2), r=h*(.25-j*.045);
+        add(new THREE.ConeGeometry(r,h*.42,9),light?pineLight:pineMat,x,y,z);
+        add(new THREE.ConeGeometry(r*.88,h*.13,9),snowMat,x,y+h*.14,z);
+      }
+      add(new THREE.SphereGeometry(.065,12,8),goldMat,x,h*.91,z);
+    }
+    tree(-2.5,-.9,2.5); tree(2.55,-1.2,2.8,true); tree(2.9,.55,2.0);
+    tree(-2.7,1.05,1.85,true); tree(.9,-2.45,1.8);
+    // Snowman
+    add(new THREE.SphereGeometry(.38,24,18),snowMat,1.65,.48,1.0);
+    add(new THREE.SphereGeometry(.27,24,18),snowMat,1.65,1.08,1.0);
+    add(new THREE.SphereGeometry(.19,20,16),mat(0x2a3030),1.65,1.45,1.0,1,.5,1);
+    add(new THREE.ConeGeometry(.09,.34,12),mat(0xd56b37),1.65,1.08,1.25,1,1,1);
+    // Glowing star above the village
+    const starShape = new THREE.Shape();
+    for(let i=0;i<10;i++){const a=Math.PI/2+i*Math.PI/5,r=i%2===0?.42:.19;const x=Math.cos(a)*r,y=Math.sin(a)*r;i?starShape.lineTo(x,y):starShape.moveTo(x,y);}
+    starShape.closePath();
+    const star = new THREE.Mesh(new THREE.ExtrudeGeometry(starShape,{depth:.09,bevelEnabled:true,bevelThickness:.04,bevelSize:.025,bevelSegments:2}),goldMat);
+    star.position.set(.2,3.05,.3); group.add(star);
+    // Glass globe shell
+    const glass = new THREE.Mesh(new THREE.SphereGeometry(4.18,64,48),new THREE.MeshPhysicalMaterial({color:0xb9e8e8,transparent:true,opacity:.105,roughness:.04,metalness:0,clearcoat:1,clearcoatRoughness:.04,side:THREE.DoubleSide,depthWrite:false}));
+    glass.position.y=1.18; glass.scale.y=1.03; group.add(glass);
+    const rim = new THREE.Mesh(new THREE.TorusGeometry(4.04,.095,12,96),mat(0xc79c55,.3,.65)); rim.rotation.x=Math.PI/2; rim.position.y=-.4; group.add(rim);
+    add(new THREE.CylinderGeometry(3.3,3.65,.42,64),mat(0x593f35,.4,.25),0,-.57,0);
+    add(new THREE.CylinderGeometry(3.65,3.8,.16,64),mat(0xc69a51,.35,.55),0,-.83,0);
+    // Snow particles float inside the globe
+    const count=550, positions=new Float32Array(count*3);
+    for(let i=0;i<count;i++){const a=Math.random()*Math.PI*2,r=Math.sqrt(Math.random())*3.7;positions[i*3]=Math.cos(a)*r;positions[i*3+1]=Math.random()*4.8;positions[i*3+2]=Math.sin(a)*r;}
+    const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(positions,3));
+    const flakes=new THREE.Points(geo,new THREE.PointsMaterial({color:0xffffff,size:.045,transparent:true,opacity:.88,sizeAttenuation:true}));group.add(flakes);
+
+    let pointerX=0, pointerY=0, targetX=0, targetY=0;
+    canvas.addEventListener('pointermove',e=>{const r=canvas.getBoundingClientRect();targetY=((e.clientX-r.left)/r.width-.5)*.48;targetX=((e.clientY-r.top)/r.height-.5)*.2;});
+    canvas.addEventListener('pointerleave',()=>{targetX=0;targetY=0;});
+    const resize=()=>{const r=wrap.getBoundingClientRect();renderer.setSize(r.width,r.height,false);camera.aspect=r.width/r.height;camera.updateProjectionMatrix();};
+    new ResizeObserver(resize).observe(wrap); resize();
+    wrap.classList.add('three-ready');
+    const clock=new THREE.Clock();
+    function animate(){
+      requestAnimationFrame(animate);
+      const t=clock.getElapsedTime();
+      pointerX+=(targetX-pointerX)*.035;pointerY+=(targetY-pointerY)*.035;
+      group.rotation.x=pointerX+Math.sin(t*.22)*.025;
+      group.rotation.y=pointerY+Math.sin(t*.18)*.045;
+      star.rotation.y=Math.sin(t*.8)*.35;
+      star.position.y=3.05+Math.sin(t*1.4)*.09;
+      glow.intensity=16+Math.sin(t*2.2)*3;
+      const p=geo.attributes.position.array;
+      for(let i=1;i<count;i++){p[i*3+1]-=.008+(i%4)*.0007;if(p[i*3+1]<-.05)p[i*3+1]=4.7;}
+      geo.attributes.position.needsUpdate=true;
+      renderer.render(scene,camera);
+    }
+    animate();
+  } catch(err) { console.warn('3D scene unavailable; showing illustrated fallback.',err); }
+}
+</script>
+
+</body></html>
